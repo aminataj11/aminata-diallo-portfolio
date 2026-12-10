@@ -8,6 +8,70 @@
         @import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Coral+Pixels&display=swap');
     </style>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Ensure heading isn't clipped at the top and tags are centered inside each card */
+        #skills {
+            padding-top: 2.5rem;
+            padding-bottom: 3rem;
+        }
+
+        #skills > h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .skill-box .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        /* Slide-up entrance animation */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .skill-box {
+            opacity: 0;
+            animation: slideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        /* Staggered slide-up timing for each box */
+        .skill-box:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+        .skill-box:nth-child(2) {
+            animation-delay: 0.25s;
+        }
+        .skill-box:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        /* Interactive hover lift on cards and skill pills */
+        .skill-box:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+        }
+
+        .skill-box .tech-tag {
+            transition: transform 0.2s ease, background-color 0.2s ease;
+            cursor: default;
+        }
+
+        .skill-box .tech-tag:hover {
+            transform: translateY(-2px) scale(1.04);
+        }
+    </style>
 </head>
 <body>
     <section id="skills">
