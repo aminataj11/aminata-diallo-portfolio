@@ -175,71 +175,48 @@ footer {
 }
 
 
-
+section,
 .experience-section {
-    background-color: white;
-    padding: 60px 20px;
-    min-height: 100vh;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding-top: 30px;
+    padding-bottom: 40px;
 }
 
-.experience-section h3 {
-    font-size: 2.5rem;
-    color: #0073e6;
-    text-align: center;
-    margin-bottom: 40px;
-    font-weight: bolder;
+@keyframes expSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(36px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .experience-item {
-    background: white;
-    max-width: 1200px; 
-    border-radius: 15px;
-    padding: 30px;
-    margin: 0 auto; 
-    transition: 0.3s;
-    text-align: center; 
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-    margin-bottom: 40px;
+    opacity: 0;
+    animation: expSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.experience-item:nth-of-type(1) {
+    animation-delay: 0.1s;
+}
+
+.experience-item:nth-of-type(2) {
+    animation-delay: 0.24s;
+}
+
+.experience-item:nth-of-type(3) {
+    animation-delay: 0.38s;
 }
 
 .experience-item:hover {
-    border-color: #007bff;
-    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.12);
 }
-
-.experience-item h4 {
-    font-size: 1.6rem; 
-    color: #0073e6;
-    margin-bottom: 10px;
-    font-weight: bolder;
-}
-
-
-.experience-item p {
-    font-size: 1.1rem;
-    text-align: center;
-    color: #333;
-    font-weight: 600;
-    margin-bottom: 15px;
-}
-
-
-.experience-item ul {
-    list-style: none;
-    padding: 0;
-    margin: 10px 0;
-    text-align: center; 
-}
-
-.experience-item ul li {
-    font-size: 15px;
-    font-family: 'Courier New', Courier, monospace;
-    font-weight: bolder;
-    color: #444;
-    margin-bottom: 8px;
-    line-height: 1.5;
-}
-
 
 
 @keyframes rainbowShift { 
