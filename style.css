@@ -174,50 +174,6 @@ footer {
 }
 
 
-.contact-card {
-    flex: 1;
-    min-width: 320px;
- 
-}
-
-.contact-links {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    align-items: center; 
-    margin-top: 20px ; 
-    text-align: center;
-    width: 100%;
-    
-
-}
-
-
-
-
-.contact-links a, .contact-links p {
-    display: inline-block;
-    text-decoration: none;
-    color: #0056b3;
-    font-size: 1.1rem;
-    font-weight: bold;
-    transition: 0.3s;
-    margin: 5px 0;
-}
-
-.contact-links a:hover {
-    color: linear-gradient(to right,
-    #00fffb, /* Red */
-        #00ffff, /* Orange */
-        #00c8ff, /* Yellow */
-        #00b3ff, /* Green */
-        #006aff, /* Blue */
-        #004882, /* Indigo */
-        #180b8b  /*Violet*/ );
-        animation: rainbowShift 3s linear 2 forwards;
-    
-}
-
 
 .experience-section {
     background-color: white;
