@@ -9,67 +9,94 @@
     </style>
     <link rel="stylesheet" href="style.css">
     <style>
-        /* Ensure heading isn't clipped at the top and tags are centered inside each card */
         #skills {
-            padding-top: 2.5rem;
-            padding-bottom: 3rem;
+            padding: 40px 24px 50px;
+            margin: 30px auto;
+            max-width: 1200px;
+            width: 88%;
+            box-sizing: border-box;
+            text-align: center;
         }
 
         #skills > h2 {
             text-align: center;
-            margin-bottom: 2rem;
+            margin: 0 auto 28px;
         }
 
-        .skill-box .tag-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 0.6rem;
-        }
-
-        /* Slide-up entrance animation */
-        @keyframes slideUp {
-            from {
-                opacity: 0;
-                transform: translateY(35px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+        .skills-container {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            justify-content: center !important;
+            align-items: stretch !important;
+            gap: 24px !important;
+            max-width: 1140px !important;
+            width: 100% !important;
+            margin: 0 auto !important;
+            padding: 10px 0 !important;
+            box-sizing: border-box !important;
         }
 
         .skill-box {
+            flex: 1 1 300px !important;
+            max-width: 360px !important;
+            margin: 0 !important;
+            text-align: center !important;
             opacity: 0;
-            animation: slideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            animation: skillsSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
-        /* Staggered slide-up timing for each box */
-        .skill-box:nth-child(1) {
-            animation-delay: 0.1s;
-        }
-        .skill-box:nth-child(2) {
-            animation-delay: 0.25s;
-        }
-        .skill-box:nth-child(3) {
-            animation-delay: 0.4s;
-        }
+        .skill-box:nth-child(1) { animation-delay: 0.1s; }
+        .skill-box:nth-child(2) { animation-delay: 0.22s; }
+        .skill-box:nth-child(3) { animation-delay: 0.34s; }
 
-        /* Interactive hover lift on cards and skill pills */
         .skill-box:hover {
             transform: translateY(-6px);
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
         }
 
+        .skill-box .project-title {
+            text-align: center !important;
+            margin: 0 auto 16px !important;
+        }
+
+        .skill-box .tag-container {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            justify-content: center !important;
+            align-items: center !important;
+            gap: 10px !important;
+            width: 100% !important;
+            margin: 18px auto 0 !important;
+            padding: 0 !important;
+        }
+
         .skill-box .tech-tag {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+            margin: 0 !important;
+            padding: 8px 14px !important;
+            font-size: 15px !important;
+            line-height: 1.3 !important;
             transition: transform 0.2s ease, background-color 0.2s ease;
-            cursor: default;
         }
 
         .skill-box .tech-tag:hover {
-            transform: translateY(-2px) scale(1.04);
+            transform: translateY(-2px);
+            background: #dceeff;
+        }
+
+        @keyframes skillsSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(36px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
     </style>
 </head>
@@ -116,4 +143,6 @@
         </div>
     </section>
 </body>
-</html>
+</html>      
+
+           
